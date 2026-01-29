@@ -16,17 +16,10 @@
             android:exported="false"
             android:theme="@style/Theme.ReceptApp" />
         <activity
-            android:name=".Farrater"
-            android:exported="false"
-            android:theme="@style/Theme.ReceptApp" />
-        <activity
             android:name=".MatratterActivity"
             android:exported="false" />
         <activity
             android:name=".DessertActivity"
-            android:exported="false" />
-        <activity
-            android:name=".FavoriterActivty"
             android:exported="false" />
         <activity
             android:name=".ReceptActivity"
