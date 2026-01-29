@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/scrollView2"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:layout_editor_absoluteX="16dp"
+    tools:layout_editor_absoluteY="284dp"
+    xmlns:tools="http://schemas.android.com/tools">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="40dp"
+        android:background="@color/lightCream"
+        tools:context=".Pannkaka">
+
+
+
+
+
+        <TextView
+            android:id="@+id/textView5"
+            android:layout_width="287dp"
+            android:layout_height="79dp"
+            android:layout_marginTop="60dp"
+            android:background="@drawable/whiterow"
+            android:gravity="center"
+            android:text="@string/pannkakan"
+            android:textColor="@color/brown"
+
+            android:textSize="40sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/imageView7"
+            android:layout_width="296dp"
+            android:layout_height="204dp"
+            android:layout_marginTop="184dp"
+            android:scaleType="fitXY"
+            android:src="@drawable/pannkakor"
+            app:layout_constraintBottom_toTopOf="@+id/textView7"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.0"
+            app:shapeAppearanceOverlay="@style/CircleCornerImageView" />
+
+        <TextView
+            android:id="@+id/textView7"
+            android:layout_width="212dp"
+            android:layout_height="259dp"
+            android:layout_marginTop="404dp"
+            android:background="@drawable/white_bg"
+            android:gravity="center"
+            android:text="@string/ingridienser_n2_1_2_dl_mj_l_n1_tsk_salt_n6dl_mj_lk_n2_gg_n_sm_r"
+            android:textSize="30sp"
+
+            app:layout_constraintBottom_toTopOf="@+id/textView8"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.496"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.241" />
+
+        <LinearLayout
+            android:id="@+id/linearLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintBottom_toBottomOf="parent"
+            tools:layout_editor_absoluteX="0dp" />
+
+        <TextView
+            android:id="@+id/textView8"
+            android:layout_width="247dp"
+            android:layout_height="434dp"
+
+
+            android:layout_marginTop="736dp"
+            android:background="@drawable/white_bg"
+            android:text="@string/instruktioner_n_1_blanda_mj_l_och_salt_n_2_vispa_till_sl_t_smet_n_3_vispa_ner_ggen_n_4_hetta_upp_stekpanna_med_sm_r_n_5_stek_pannkakorna"
+
+            android:textSize="30sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.501"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/button13"
+            android:layout_width="49dp"
+            android:layout_height="48dp"
+            android:text="@string/x"
+            android:textSize="25sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.98"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.0" />
+
+        <TextView
+            android:id="@+id/textView9"
+            android:layout_width="228dp"
+            android:layout_height="73dp"
+            android:layout_marginTop="36dp"
+            android:background="@drawable/white_bg"
+            android:gravity="center"
+            android:text="@string/l_gg_till_som_favorit"
+            android:textSize="30sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.185"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView8" />
+
+        <Button
+            android:id="@+id/button14"
+            android:layout_width="86dp"
+            android:layout_height="68dp"
+            android:layout_marginStart="4dp"
+            android:layout_marginTop="1208dp"
+            android:background="@drawable/osynlig"
+            android:text="@string/whiteh"
+            android:textSize="30sp"
+            app:layout_constraintStart_toEndOf="@+id/textView9"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

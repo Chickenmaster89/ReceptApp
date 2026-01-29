@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/scrollView2"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:layout_editor_absoluteX="16dp"
+    tools:layout_editor_absoluteY="284dp"
+    xmlns:tools="http://schemas.android.com/tools">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="40dp"
+        android:background="@color/lightCream"
+        tools:context=".Appelpaj">
+
+
+
+
+
+        <TextView
+            android:id="@+id/textView5"
+            android:layout_width="224dp"
+            android:layout_height="66dp"
+            android:layout_marginTop="60dp"
+            android:background="@drawable/whiterow"
+            android:gravity="center"
+            android:text="@string/aappelpaj"
+            android:textColor="@color/brown"
+
+            android:textSize="40sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/imageView7"
+            android:layout_width="296dp"
+            android:layout_height="204dp"
+            android:layout_marginTop="184dp"
+            android:scaleType="fitXY"
+            android:src="@drawable/appelpaj"
+            app:layout_constraintBottom_toTopOf="@+id/textView7"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.0"
+            app:shapeAppearanceOverlay="@style/CircleCornerImageView" />
+
+        <TextView
+            android:id="@+id/textView7"
+            android:layout_width="244dp"
+            android:layout_height="256dp"
+            android:layout_marginTop="404dp"
+            android:background="@drawable/white_bg"
+            android:gravity="center"
+            android:text="@string/ingridienser_n3_4_pplen_n1_5_dl_socker_n1_tsk_kanel_n_150g_sm_r_n_3_dl_vetemj_l"
+            android:textSize="30sp"
+
+            app:layout_constraintBottom_toTopOf="@+id/textView8"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.496"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.241" />
+
+        <LinearLayout
+            android:id="@+id/linearLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintBottom_toBottomOf="parent"
+            tools:layout_editor_absoluteX="0dp" />
+
+        <TextView
+            android:id="@+id/textView8"
+            android:layout_width="247dp"
+            android:layout_height="512dp"
+
+
+            android:layout_marginTop="736dp"
+            android:background="@drawable/white_bg"
+            android:text="@string/instruktioner_n1_ugn_200_n2_skala_pplen_n3_blanda_socker_och_kanel_n_4_str_ver_pplena_n_5_nyp_ihop_sm_r_mj_l_till_en_smulig_deg_n_6_str_degen_ver_pplena_n_7_s_tt_i_ugnen_i_25_minuter"
+
+            android:textSize="30sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.501"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/button13"
+            android:layout_width="49dp"
+            android:layout_height="47dp"
+            android:text="@string/x"
+            android:textSize="25sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.969"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.019" />
+
+        <TextView
+            android:id="@+id/textView9"
+            android:layout_width="228dp"
+            android:layout_height="73dp"
+            android:layout_marginTop="36dp"
+            android:background="@drawable/white_bg"
+            android:gravity="center"
+            android:text="@string/l_gg_till_som_favorit"
+            android:textSize="30sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.185"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView8" />
+
+        <Button
+            android:id="@+id/button14"
+            android:layout_width="86dp"
+            android:layout_height="68dp"
+            android:layout_marginStart="4dp"
+            android:layout_marginTop="1284dp"
+            android:background="@drawable/osynlig"
+            android:text="@string/whiteh"
+            android:textSize="30sp"
+            app:layout_constraintStart_toEndOf="@+id/textView9"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
